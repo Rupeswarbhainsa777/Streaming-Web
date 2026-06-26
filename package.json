@@ -1,7 +1,7 @@
 {
   "name": "streaming-platform",
   "version": "1.0.0",
-  "description": "A Backend Project To lear Mearn Stack ",
+  "description": "A project To learn Backend With Js",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
