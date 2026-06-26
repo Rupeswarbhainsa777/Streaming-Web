@@ -1,0 +1,11 @@
+{
+  "name": "streaming-platform",
+  "version": "1.0.0",
+  "description": "A Backend Project To lear Mearn Stack ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Rupeswar Bhainsa",
+  "license": "ISC"
+}
