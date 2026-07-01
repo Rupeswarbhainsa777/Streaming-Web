@@ -1,2 +1,3 @@
 
-export const DB_NAME='streaming-web';
+
+export const DB_NAME= "Streamweb";

@@ -5,8 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fc298e59-d30f-4823-aafc-677372572001" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/db/index.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/constants.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/constants.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,6 +38,7 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
@@ -71,7 +75,17 @@
       <updated>1782505418637</updated>
       <workItem from="1782505419816" duration="586000" />
       <workItem from="1782506024009" duration="2066000" />
-      <workItem from="1782543692786" duration="1143000" />
+      <workItem from="1782543692786" duration="3674000" />
+      <workItem from="1782570973727" duration="3410000" />
+      <workItem from="1782577148968" duration="2033000" />
+      <workItem from="1782591869314" duration="17000" />
+      <workItem from="1782716917177" duration="2678000" />
+      <workItem from="1782741678112" duration="250000" />
+      <workItem from="1782802961534" duration="1426000" />
+      <workItem from="1782832614368" duration="648000" />
+      <workItem from="1782833847836" duration="1713000" />
+      <workItem from="1782854084614" duration="1203000" />
+      <workItem from="1782891509056" duration="1141000" />
     </task>
     <servers />
   </component>
