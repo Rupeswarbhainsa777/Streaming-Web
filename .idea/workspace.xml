@@ -5,11 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fc298e59-d30f-4823-aafc-677372572001" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/middlewares/multer.middlewares.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/Cloudinary.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/middlewares/multer.middlewares.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/middlewares/multer.middlewares.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,7 +89,8 @@
       <workItem from="1783008879038" duration="1310000" />
       <workItem from="1783010726557" duration="21000" />
       <workItem from="1783324725632" duration="1601000" />
-      <workItem from="1783436757862" duration="3712000" />
+      <workItem from="1783436757862" duration="3920000" />
+      <workItem from="1783529763979" duration="891000" />
     </task>
     <servers />
   </component>
